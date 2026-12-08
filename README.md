@@ -1,4 +1,4 @@
-# Basic-Movement
+# Basic Movement
 Learn by example! Learn one method of basic movement.
 
 Basic Movement Project Files:
