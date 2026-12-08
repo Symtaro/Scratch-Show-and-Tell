@@ -1,4 +1,4 @@
-# Scratch-Lessons
+# Scratch Lessons
 Use these open source examples for learning how to code with Scratch or use them as project bases to speed up your workflow! No credit required.
 
 Choose a Scratch project to download from the Releases section and follow the YouTube tutorial below!
