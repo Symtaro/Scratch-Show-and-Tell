@@ -1,5 +1,5 @@
 # Basic Movement
-Learn by example! Learn one method of basic movement.
+I made a basic movement script! Download and import it into a new project to see how I did it.
 
 Basic Movement Project Files:
 https://github.com/Symtaro/Scratch-Lessons/releases/tag/Basic-Movement
